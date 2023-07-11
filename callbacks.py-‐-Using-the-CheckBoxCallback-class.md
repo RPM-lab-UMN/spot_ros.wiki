@@ -170,7 +170,7 @@ After the call to the menu handler's `insert` method, don't forget to set an ini
 
 ```python
 handle = menu_handler.insert("Example Checkbox", callback=ExampleCheckboxCallback(menu_handler=menu_handler, 
-                                                                         marker_server=server, 
-                                                                         user_string="foo"))
+                                                                                  marker_server=server, 
+                                                                                  user_string="foo"))
 menu_handler.setCheckState(handle, menu_handler.UNCHECKED)
 ```
