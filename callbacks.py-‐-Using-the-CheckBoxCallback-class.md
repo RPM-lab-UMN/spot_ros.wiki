@@ -131,7 +131,7 @@ We also want the button to track and print how many times it has been checked & 
 All together, our class is now
 ```python
 class ExampleCheckboxCallback(CheckBoxCallback):
-    __init__(self, menu_handler, marker_server, user_string):
+    def __init__(self, menu_handler, marker_server, user_string):
         super().__init__(menu_handler, marker_server)
 
         self.s = user_string
