@@ -176,4 +176,6 @@ menu_handler.setCheckState(handle, menu_handler.UNCHECKED)
 ```
 
 All together, in-action:
-[Screencast from 07-13-2023 12:08:10 PM.webm](https://github.com/RPM-lab-UMN/spot_ros/assets/48164514/299dc0d2-3585-40c5-8ad0-cd9e3534ab21)
+
+https://github.com/RPM-lab-UMN/spot_ros/assets/48164514/85a71d99-2465-4735-808b-6c1974509929
+
